@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    background-color: lightblue;
+    padding: 20px;
+    
+}
+ul,li,h1{
+    display: inline;
+    
+}
+ul{
+    display: inline;
+    margin-left: 60%;
+
+
+}
+li:hover{
+    color: white;
+    cursor: pointer;
+}
+.body{
+    background-color:rgb(247, 247, 241);
+    border: 2px solid black;
+    width:100vw;
+    height: 100vh;
+
+}
+.heading{
+     border: 2px solid black;
+     height: 70px;
+     width: 500px;
+     margin-top: 70px;
+     margin-left: 50px;
+     background-color: pink;
+     font-weight: 400;
+     padding: 10px;
+     text-align: center;
+     
+}
+.about{
+    border: 2px solid black;
+    padding: 20px;
+    height:330px;
+    width: 300px;
+    margin-top: 40px;
+    margin-left: 100px;
+    background-color:pink;
+
+
+}
+.about h2{
+    text-align: center;
+
+}
+.about h4{
+  display: flex;
+  height: 50px;
+  align-items: center;
+  margin-left: 70px;
+  
+}
+.profile{
+    border-radius: 30px;
+    height:300px;
+    width: 300px;
+    background-color:pink;
+    margin-left: 900px;
+    margin-bottom: 300px;
+     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    
+
+
+}
+.profile img{
+    
+    width: 120px;
+    border-radius: 50%;
+    margin-left: 70px;
+    padding: 10px;
+}
+.profile h3{
+    text-align: center;
+    margin-top: 30px;
+}
+
